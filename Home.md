@@ -1,1 +1,1 @@
-Welcome to the StarWarGameProject wiki!
+Bienvenue dans le wiki de StarWars Game project !
